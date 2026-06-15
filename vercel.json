@@ -1,0 +1,8 @@
+{
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- src/ public/ package.json package-lock.json vite.config.ts tsconfig.json postcss.config.js tailwind.config.js vercel.json index.html",
+  "build": {
+    "env": {
+      "NPM_CONFIG_CACHE": "/vercel/.cache/npm"
+    }
+  }
+}
